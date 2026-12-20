@@ -88,7 +88,7 @@
                 return;
             }
 
-            // Optional: ask for confirmation before saving
+            // ask ebfore saving
             DialogResult confirm = MessageBox.Show(
                 "Are you sure you want to save this product?",
                 "Confirm Save",
